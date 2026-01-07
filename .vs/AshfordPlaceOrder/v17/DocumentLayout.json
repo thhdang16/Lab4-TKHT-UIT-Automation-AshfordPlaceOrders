@@ -1,0 +1,47 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\THAIHOANGHAIDANG\\OneDrive\\M\u00E1y t\u00EDnh\\sv\\Thi\u1EBFt k\u1EBF h\u1EC7 th\u1ED1ng TM\u0110T\\Lab 4\\AshfordPlaceOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2096099D-9F59-48BA-9561-1E9C356BD270}|AshfordPlaceOrder\\AshfordPlaceOrder.csproj|c:\\users\\thaihoanghaidang\\onedrive\\m\u00E1y t\u00EDnh\\sv\\thi\u1EBFt k\u1EBF h\u1EC7 th\u1ED1ng tm\u0111t\\lab 4\\ashfordplaceorder\\ashfordplaceorder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2096099D-9F59-48BA-9561-1E9C356BD270}|AshfordPlaceOrder\\AshfordPlaceOrder.csproj|solutionrelative:ashfordplaceorder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 296,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\THAIHOANGHAIDANG\\OneDrive\\M\u00E1y t\u00EDnh\\sv\\Thi\u1EBFt k\u1EBF h\u1EC7 th\u1ED1ng TM\u0110T\\Lab 4\\AshfordPlaceOrder\\AshfordPlaceOrder\\Program.cs",
+              "RelativeDocumentMoniker": "AshfordPlaceOrder\\Program.cs",
+              "ToolTip": "C:\\Users\\THAIHOANGHAIDANG\\OneDrive\\M\u00E1y t\u00EDnh\\sv\\Thi\u1EBFt k\u1EBF h\u1EC7 th\u1ED1ng TM\u0110T\\Lab 4\\AshfordPlaceOrder\\AshfordPlaceOrder\\Program.cs",
+              "RelativeToolTip": "AshfordPlaceOrder\\Program.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAADkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:15:40.021Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 296,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
